@@ -13,15 +13,17 @@ libraries for working with the Lystok API v1 from your own code.
 
 ### SDKs
 
-| Language | Repository | Status |
+| Language | Repository | Needs |
 |---|---|---|
-| JavaScript / TypeScript | `lystok-js` | planned |
-| PHP | `lystok-php` | planned |
-| Python | `lystok-python` | planned |
-| Go | `lystok-go` | planned |
-| Rust | `lystok-rust` | planned |
-| C# / .NET | `lystok-dotnet` | planned |
-| Java / Kotlin | `lystok-java` | planned |
+| JavaScript / TypeScript | [lystok-js](https://github.com/lystokhq/lystok-js) | Node.js 20.19+, Bun, Deno |
+| Python | [lystok-python](https://github.com/lystokhq/lystok-python) | Python 3.11+ |
+| PHP | [lystok-php](https://github.com/lystokhq/lystok-php) | PHP 8.2+ |
+| Go | [lystok-go](https://github.com/lystokhq/lystok-go) | Go 1.23+ |
+| Rust | [lystok-rust](https://github.com/lystokhq/lystok-rust) | Rust 1.85+ |
+| C# / .NET | [lystok-dotnet](https://github.com/lystokhq/lystok-dotnet) | .NET 8+ |
+| Java / Kotlin | [lystok-java](https://github.com/lystokhq/lystok-java) | Java 17+ |
+| Ruby | [lystok-ruby](https://github.com/lystokhq/lystok-ruby) | Ruby 3.2+ |
 
 Each SDK sends emails (one or a batch, from a template or your own HTML), checks their status, manages contacts and
-verifies the signatures of Lystok webhooks.
+verifies the signatures of Lystok webhooks. They are MIT-licensed and are not on the package registries yet: install
+them from GitHub for now.
